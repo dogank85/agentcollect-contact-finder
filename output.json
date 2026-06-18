@@ -1,0 +1,644 @@
+[
+  {
+    "company_name": "Cedar Ridge Plumbing LLC",
+    "contact_name": "Daniel Ortega",
+    "contact_role": "Owner",
+    "contact_email_or_phone": "d.ortega@cedarridgeplumbing.com",
+    "confidence_score": 100,
+    "source": "registry, listing, enrichment",
+    "needs_human_review": false,
+    "evidence": [
+      {
+        "source": "registry",
+        "field": "name",
+        "value": "Daniel Ortega",
+        "sourceUrl": "mock://registry/ne/cedar-ridge-plumbing"
+      },
+      {
+        "source": "registry",
+        "field": "role",
+        "value": "Owner",
+        "sourceUrl": "mock://registry/ne/cedar-ridge-plumbing"
+      },
+      {
+        "source": "listing",
+        "field": "name",
+        "value": "Daniel Ortega",
+        "sourceUrl": "mock://listing/cedar-ridge-plumbing"
+      },
+      {
+        "source": "listing",
+        "field": "phone",
+        "value": "+1-402-555-0148",
+        "sourceUrl": "mock://listing/cedar-ridge-plumbing"
+      },
+      {
+        "source": "enrichment",
+        "field": "email",
+        "value": "d.ortega@cedarridgeplumbing.com",
+        "sourceUrl": "mock://enrichment/cedar-ridge-plumbing"
+      }
+    ]
+  },
+  {
+    "company_name": "Bayview Auto Repair",
+    "contact_name": "Karen Liu",
+    "contact_role": "Owner",
+    "contact_email_or_phone": "karen@bayviewauto.com",
+    "confidence_score": 100,
+    "source": "registry, enrichment",
+    "needs_human_review": false,
+    "evidence": [
+      {
+        "source": "registry",
+        "field": "name",
+        "value": "Karen Liu",
+        "sourceUrl": "mock://registry/wa/bayview-auto-repair"
+      },
+      {
+        "source": "registry",
+        "field": "role",
+        "value": "Owner",
+        "sourceUrl": "mock://registry/wa/bayview-auto-repair"
+      },
+      {
+        "source": "enrichment",
+        "field": "email",
+        "value": "karen@bayviewauto.com",
+        "sourceUrl": "mock://enrichment/bayview-auto-repair"
+      },
+      {
+        "source": "enrichment",
+        "field": "phone",
+        "value": "+1-253-555-0192",
+        "sourceUrl": "mock://enrichment/bayview-auto-repair"
+      }
+    ]
+  },
+  {
+    "company_name": "Sunbelt Roofing Co",
+    "contact_name": "",
+    "contact_role": "",
+    "contact_email_or_phone": "",
+    "confidence_score": 50,
+    "source": "listing, enrichment",
+    "needs_human_review": true,
+    "evidence": [
+      {
+        "source": "listing",
+        "field": "phone",
+        "value": "+1-480-555-0133",
+        "sourceUrl": "mock://listing/sunbelt-roofing"
+      },
+      {
+        "source": "enrichment",
+        "field": "email",
+        "value": "office@sunbeltroofingaz.com",
+        "sourceUrl": "mock://enrichment/sunbelt-roofing"
+      },
+      {
+        "source": "enrichment",
+        "field": "phone",
+        "value": "+1-480-555-0133",
+        "sourceUrl": "mock://enrichment/sunbelt-roofing"
+      }
+    ]
+  },
+  {
+    "company_name": "Riverside Print & Sign",
+    "contact_name": "",
+    "contact_role": "",
+    "contact_email_or_phone": "",
+    "confidence_score": 16,
+    "source": "enrichment",
+    "needs_human_review": true,
+    "evidence": [
+      {
+        "source": "enrichment",
+        "field": "email",
+        "value": "info@riversideprint.biz",
+        "sourceUrl": "mock://enrichment/riverside-print-sign"
+      }
+    ]
+  },
+  {
+    "company_name": "Magnolia Family Dental",
+    "contact_name": "Dr. Patel",
+    "contact_role": "",
+    "contact_email_or_phone": "",
+    "confidence_score": 40,
+    "source": "listing",
+    "needs_human_review": true,
+    "evidence": [
+      {
+        "source": "listing",
+        "field": "name",
+        "value": "Dr. Patel",
+        "sourceUrl": "mock://listing/magnolia-family-dental"
+      },
+      {
+        "source": "listing",
+        "field": "phone",
+        "value": "+1-478-555-0117",
+        "sourceUrl": "mock://listing/magnolia-family-dental"
+      }
+    ]
+  },
+  {
+    "company_name": "Northgate HVAC Services",
+    "contact_name": "Thomas Reed",
+    "contact_role": "Registered Agent",
+    "contact_email_or_phone": "",
+    "confidence_score": 25,
+    "source": "registry",
+    "needs_human_review": true,
+    "evidence": [
+      {
+        "source": "registry",
+        "field": "name",
+        "value": "Thomas Reed",
+        "sourceUrl": "mock://registry/oh/northgate-hvac"
+      },
+      {
+        "source": "registry",
+        "field": "role",
+        "value": "Registered Agent",
+        "sourceUrl": "mock://registry/oh/northgate-hvac"
+      }
+    ]
+  },
+  {
+    "company_name": "Pioneer Landscaping Inc",
+    "contact_name": "Maria Gomez",
+    "contact_role": "President",
+    "contact_email_or_phone": "maria@pioneerlandscaping.com",
+    "confidence_score": 100,
+    "source": "registry, listing, enrichment",
+    "needs_human_review": false,
+    "evidence": [
+      {
+        "source": "registry",
+        "field": "name",
+        "value": "Maria Gomez",
+        "sourceUrl": "mock://registry/id/pioneer-landscaping"
+      },
+      {
+        "source": "registry",
+        "field": "role",
+        "value": "President",
+        "sourceUrl": "mock://registry/id/pioneer-landscaping"
+      },
+      {
+        "source": "listing",
+        "field": "name",
+        "value": "Maria Gomez",
+        "sourceUrl": "mock://listing/pioneer-landscaping"
+      },
+      {
+        "source": "listing",
+        "field": "phone",
+        "value": "+1-208-555-0175",
+        "sourceUrl": "mock://listing/pioneer-landscaping"
+      },
+      {
+        "source": "enrichment",
+        "field": "email",
+        "value": "maria@pioneerlandscaping.com",
+        "sourceUrl": "mock://enrichment/pioneer-landscaping"
+      },
+      {
+        "source": "enrichment",
+        "field": "phone",
+        "value": "+1-208-555-0175",
+        "sourceUrl": "mock://enrichment/pioneer-landscaping"
+      }
+    ]
+  },
+  {
+    "company_name": "Harbor Light Electric",
+    "contact_name": "Sean Murphy",
+    "contact_role": "Owner",
+    "contact_email_or_phone": "+1-508-555-0160",
+    "confidence_score": 87,
+    "source": "registry, listing",
+    "needs_human_review": false,
+    "evidence": [
+      {
+        "source": "registry",
+        "field": "name",
+        "value": "Sean Murphy",
+        "sourceUrl": "mock://registry/ma/harbor-light-electric"
+      },
+      {
+        "source": "registry",
+        "field": "role",
+        "value": "Owner",
+        "sourceUrl": "mock://registry/ma/harbor-light-electric"
+      },
+      {
+        "source": "listing",
+        "field": "name",
+        "value": "S. Murphy",
+        "sourceUrl": "mock://listing/harbor-light-electric"
+      },
+      {
+        "source": "listing",
+        "field": "phone",
+        "value": "+1-508-555-0160",
+        "sourceUrl": "mock://listing/harbor-light-electric"
+      }
+    ]
+  },
+  {
+    "company_name": "Summit Pest Control",
+    "contact_name": "",
+    "contact_role": "",
+    "contact_email_or_phone": "",
+    "confidence_score": 16,
+    "source": "enrichment",
+    "needs_human_review": true,
+    "evidence": [
+      {
+        "source": "enrichment",
+        "field": "email",
+        "value": "contact@summitpest.io",
+        "sourceUrl": "mock://enrichment/summit-pest-control"
+      }
+    ]
+  },
+  {
+    "company_name": "Greenfield Catering Group",
+    "contact_name": "Angela Brooks",
+    "contact_role": "Owner",
+    "contact_email_or_phone": "a.brooks@greenfieldcater.com",
+    "confidence_score": 100,
+    "source": "registry, enrichment",
+    "needs_human_review": false,
+    "evidence": [
+      {
+        "source": "registry",
+        "field": "name",
+        "value": "Angela Brooks",
+        "sourceUrl": "mock://registry/mo/greenfield-catering"
+      },
+      {
+        "source": "registry",
+        "field": "role",
+        "value": "Owner",
+        "sourceUrl": "mock://registry/mo/greenfield-catering"
+      },
+      {
+        "source": "enrichment",
+        "field": "email",
+        "value": "a.brooks@greenfieldcater.com",
+        "sourceUrl": "mock://enrichment/greenfield-catering"
+      },
+      {
+        "source": "enrichment",
+        "field": "phone",
+        "value": "+1-417-555-0151",
+        "sourceUrl": "mock://enrichment/greenfield-catering"
+      }
+    ]
+  },
+  {
+    "company_name": "Lakeside Auto Glass",
+    "contact_name": "Jeff (manager)",
+    "contact_role": "",
+    "contact_email_or_phone": "jeff@lakesideglass.net",
+    "confidence_score": 85,
+    "source": "listing, enrichment",
+    "needs_human_review": false,
+    "evidence": [
+      {
+        "source": "listing",
+        "field": "name",
+        "value": "Jeff (manager)",
+        "sourceUrl": "mock://listing/lakeside-auto-glass"
+      },
+      {
+        "source": "listing",
+        "field": "phone",
+        "value": "+1-608-555-0129",
+        "sourceUrl": "mock://listing/lakeside-auto-glass"
+      },
+      {
+        "source": "enrichment",
+        "field": "email",
+        "value": "jeff@lakesideglass.net",
+        "sourceUrl": "mock://enrichment/lakeside-auto-glass"
+      }
+    ]
+  },
+  {
+    "company_name": "Ironclad Welding Shop",
+    "contact_name": "Bob Kowalski",
+    "contact_role": "",
+    "contact_email_or_phone": "",
+    "confidence_score": 40,
+    "source": "listing, enrichment",
+    "needs_human_review": true,
+    "evidence": [
+      {
+        "source": "listing",
+        "field": "name",
+        "value": "Bob Kowalski",
+        "sourceUrl": "mock://listing/ironclad-welding"
+      },
+      {
+        "source": "listing",
+        "field": "phone",
+        "value": "+1-412-555-0184",
+        "sourceUrl": "mock://listing/ironclad-welding"
+      },
+      {
+        "source": "enrichment",
+        "field": "email",
+        "value": "bob@ironcladweld.com",
+        "sourceUrl": "mock://enrichment/ironclad-welding"
+      },
+      {
+        "source": "enrichment",
+        "field": "phone",
+        "value": "+1-412-555-0184",
+        "sourceUrl": "mock://enrichment/ironclad-welding"
+      }
+    ]
+  },
+  {
+    "company_name": "Coastal Breeze Pool Service",
+    "contact_name": "Tina Alvarez",
+    "contact_role": "Manager",
+    "contact_email_or_phone": "",
+    "confidence_score": 40,
+    "source": "registry",
+    "needs_human_review": true,
+    "evidence": [
+      {
+        "source": "registry",
+        "field": "name",
+        "value": "Tina Alvarez",
+        "sourceUrl": "mock://registry/fl/coastal-breeze-pool"
+      },
+      {
+        "source": "registry",
+        "field": "role",
+        "value": "Manager",
+        "sourceUrl": "mock://registry/fl/coastal-breeze-pool"
+      }
+    ]
+  },
+  {
+    "company_name": "Redwood Cabinetry",
+    "contact_name": "",
+    "contact_role": "",
+    "contact_email_or_phone": "",
+    "confidence_score": 0,
+    "source": "",
+    "needs_human_review": true,
+    "evidence": []
+  },
+  {
+    "company_name": "Anchor Marine Supply",
+    "contact_name": "",
+    "contact_role": "",
+    "contact_email_or_phone": "",
+    "confidence_score": 21,
+    "source": "enrichment",
+    "needs_human_review": true,
+    "evidence": [
+      {
+        "source": "enrichment",
+        "field": "email",
+        "value": "sales@anchormarine.co",
+        "sourceUrl": "mock://enrichment/anchor-marine"
+      },
+      {
+        "source": "enrichment",
+        "field": "phone",
+        "value": "+1-207-555-0138",
+        "sourceUrl": "mock://enrichment/anchor-marine"
+      }
+    ]
+  },
+  {
+    "company_name": "Desert Sky Solar",
+    "contact_name": "",
+    "contact_role": "",
+    "contact_email_or_phone": "",
+    "confidence_score": 0,
+    "source": "",
+    "needs_human_review": true,
+    "evidence": []
+  },
+  {
+    "company_name": "Brookside Veterinary Clinic",
+    "contact_name": "Dr. Emily Hart",
+    "contact_role": "Owner",
+    "contact_email_or_phone": "emily.hart@brooksidevet.com",
+    "confidence_score": 100,
+    "source": "registry, listing, enrichment",
+    "needs_human_review": false,
+    "evidence": [
+      {
+        "source": "registry",
+        "field": "name",
+        "value": "Dr. Emily Hart",
+        "sourceUrl": "mock://registry/tn/brookside-vet"
+      },
+      {
+        "source": "registry",
+        "field": "role",
+        "value": "Owner",
+        "sourceUrl": "mock://registry/tn/brookside-vet"
+      },
+      {
+        "source": "listing",
+        "field": "name",
+        "value": "Dr. Emily Hart",
+        "sourceUrl": "mock://listing/brookside-vet"
+      },
+      {
+        "source": "listing",
+        "field": "phone",
+        "value": "+1-423-555-0109",
+        "sourceUrl": "mock://listing/brookside-vet"
+      },
+      {
+        "source": "enrichment",
+        "field": "email",
+        "value": "emily.hart@brooksidevet.com",
+        "sourceUrl": "mock://enrichment/brookside-vet"
+      }
+    ]
+  },
+  {
+    "company_name": "Cornerstone Masonry",
+    "contact_name": "",
+    "contact_role": "",
+    "contact_email_or_phone": "",
+    "confidence_score": 0,
+    "source": "",
+    "needs_human_review": true,
+    "evidence": []
+  },
+  {
+    "company_name": "Velvet Thread Tailoring",
+    "contact_name": "",
+    "contact_role": "",
+    "contact_email_or_phone": "",
+    "confidence_score": 0,
+    "source": "",
+    "needs_human_review": true,
+    "evidence": []
+  },
+  {
+    "company_name": "Frontier Towing & Recovery",
+    "contact_name": "",
+    "contact_role": "",
+    "contact_email_or_phone": "",
+    "confidence_score": 0,
+    "source": "",
+    "needs_human_review": true,
+    "evidence": []
+  },
+  {
+    "company_name": "Blue Heron Landscaping",
+    "contact_name": "",
+    "contact_role": "",
+    "contact_email_or_phone": "",
+    "confidence_score": 0,
+    "source": "",
+    "needs_human_review": true,
+    "evidence": []
+  },
+  {
+    "company_name": "Ace Mobile Locksmith",
+    "contact_name": "",
+    "contact_role": "",
+    "contact_email_or_phone": "",
+    "confidence_score": 0,
+    "source": "",
+    "needs_human_review": true,
+    "evidence": []
+  },
+  {
+    "company_name": "Maple Leaf Bakery",
+    "contact_name": "",
+    "contact_role": "",
+    "contact_email_or_phone": "",
+    "confidence_score": 40,
+    "source": "listing",
+    "needs_human_review": true,
+    "evidence": [
+      {
+        "source": "listing",
+        "field": "phone",
+        "value": "+1-802-555-0121",
+        "sourceUrl": "mock://listing/maple-leaf-bakery"
+      }
+    ]
+  },
+  {
+    "company_name": "Granite Peak Surveying",
+    "contact_name": "",
+    "contact_role": "",
+    "contact_email_or_phone": "",
+    "confidence_score": 0,
+    "source": "",
+    "needs_human_review": true,
+    "evidence": []
+  },
+  {
+    "company_name": "Tidewater Plumbing & Heating",
+    "contact_name": "George Whitfield",
+    "contact_role": "Owner",
+    "contact_email_or_phone": "g.whitfield@tidewaterph.com",
+    "confidence_score": 100,
+    "source": "registry, enrichment",
+    "needs_human_review": false,
+    "evidence": [
+      {
+        "source": "registry",
+        "field": "name",
+        "value": "George Whitfield",
+        "sourceUrl": "mock://registry/va/tidewater-plumbing"
+      },
+      {
+        "source": "registry",
+        "field": "role",
+        "value": "Owner",
+        "sourceUrl": "mock://registry/va/tidewater-plumbing"
+      },
+      {
+        "source": "enrichment",
+        "field": "email",
+        "value": "g.whitfield@tidewaterph.com",
+        "sourceUrl": "mock://enrichment/tidewater-plumbing"
+      },
+      {
+        "source": "enrichment",
+        "field": "phone",
+        "value": "+1-757-555-0167",
+        "sourceUrl": "mock://enrichment/tidewater-plumbing"
+      }
+    ]
+  },
+  {
+    "company_name": "Sierra Vista Auto Body",
+    "contact_name": "",
+    "contact_role": "",
+    "contact_email_or_phone": "",
+    "confidence_score": 0,
+    "source": "",
+    "needs_human_review": true,
+    "evidence": []
+  },
+  {
+    "company_name": "Hometown Hardware Co",
+    "contact_name": "",
+    "contact_role": "",
+    "contact_email_or_phone": "",
+    "confidence_score": 17,
+    "source": "enrichment",
+    "needs_human_review": true,
+    "evidence": [
+      {
+        "source": "enrichment",
+        "field": "email",
+        "value": "info@hometownhardware.com",
+        "sourceUrl": "mock://enrichment/hometown-hardware"
+      }
+    ]
+  },
+  {
+    "company_name": "Evergreen Tree Care",
+    "contact_name": "",
+    "contact_role": "",
+    "contact_email_or_phone": "",
+    "confidence_score": 0,
+    "source": "",
+    "needs_human_review": true,
+    "evidence": []
+  },
+  {
+    "company_name": "Liberty Sign & Awning",
+    "contact_name": "",
+    "contact_role": "",
+    "contact_email_or_phone": "",
+    "confidence_score": 0,
+    "source": "",
+    "needs_human_review": true,
+    "evidence": []
+  },
+  {
+    "company_name": "Crescent Moon Cafe",
+    "contact_name": "",
+    "contact_role": "",
+    "contact_email_or_phone": "",
+    "confidence_score": 0,
+    "source": "",
+    "needs_human_review": true,
+    "evidence": []
+  }
+]
