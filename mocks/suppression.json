@@ -1,0 +1,5 @@
+{
+  "_comment": "Opt-out / suppression list. Any email or phone here is never emitted as a contact; the row is routed to human review instead. Shipped empty so the demo run stays honest — the mechanism is proven by a unit test in src/score.test.ts.",
+  "emails": [],
+  "phones": []
+}

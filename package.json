@@ -1,0 +1,17 @@
+{
+  "name": "contact-finder",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Decision-maker contact finder for B2B collections — precision-first, against mocked providers.",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^4.1.9"
+  }
+}
